@@ -84,9 +84,8 @@
     },
     "totalTypeScript.hideAllTips": false,
     "totalTypeScript.hideBasicTips": false,
-    "gitlens.ai.model": "vscode",
-    "gitlens.ai.vscode.model": "copilot:gpt-4.1",
     "chat.mcp.gallery.enabled": true,
     "dart.flutterSdkPath": "/Users/ciprian/flutter",
-    "chat.remoteAgentHosts": []
+    "chat.remoteAgentHosts": [],
+    "js/ts.experimental.useTsgo": true
 }
