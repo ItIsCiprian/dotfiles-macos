@@ -87,5 +87,6 @@
     "chat.mcp.gallery.enabled": true,
     "dart.flutterSdkPath": "/Users/ciprian/flutter",
     "chat.remoteAgentHosts": [],
-    "js/ts.experimental.useTsgo": true
+    "js/ts.experimental.useTsgo": true,
+    "window.density.layout": "compact"
 }
